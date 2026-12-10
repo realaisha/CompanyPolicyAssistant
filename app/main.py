@@ -75,6 +75,14 @@ def ask_question(request: QuestionRequest):
         chunks,
         top_k=3
     )
+    print("\nDEBUG - Retrieved chunks:")
+
+    for chunk in retrieved_chunks:
+        print(
+            f"Score: {chunk['score']:.4f} | "
+            f"Source: {chunk['source']} | "
+            f"Section: {chunk['section']}"
+        )
 
     # Generate answer with citations
     result = generate_answer(
