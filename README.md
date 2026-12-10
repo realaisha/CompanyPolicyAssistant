@@ -162,3 +162,8 @@ The test suite covers document processing, embeddings, vector storage, retrieval
 ## Project Status
 
 Functional prototype with REST API and automated tests.
+## Demo
+
+Watch the project demonstration:
+
+[Company Policy Q&A Assistant – Demo Video](https://drive.google.com/file/d/1wbqHl9_9LAa4Axg6uMolxfi9armIgev8/view?usp=drive_link)
