@@ -86,3 +86,6 @@ This reads `test_questions.csv` and overwrites `results.csv`. The `outcome` and
 
 All four failures happened at answer generation: the needed section had been
 retrieved. Details are in `results.csv`.
+
+## DEMO VIDEO
+here's a linck to the demo video: https://drive.google.com/file/d/1wbqHl9_9LAa4Axg6uMolxfi9armIgev8/view?usp=drive_link
